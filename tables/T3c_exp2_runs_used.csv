@@ -1,0 +1,4 @@
+workers,status,run,experiment,trials,trials_per_task,disk_gb,run_id
+1,included,Run B,worker_scaling,33,3,100,worker_scaling_1w_20261123T080830Z
+2,included,Run A,data_scaling,33,3,100,data_scaling_2w_20261123T045641Z
+5,included,Run D,worker_scaling,33,3,80,worker_scaling_5w_20261123T100107Z

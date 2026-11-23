@@ -1,0 +1,4 @@
+run,experiment,cluster,workers_active,workers_billed,executors,disk,datasets,trials,failed,duration_min,status,note,run_id
+Run A,data_scaling,1 × n2-standard-4 + 2 × n1-standard-2,2,2,3,100 GB pd-balanced,"100MB, 500MB, 1GB, 2GB, 5GB",165,0,131.5,complete,,data_scaling_2w_20261123T045641Z
+Run B,worker_scaling,1 × n2-standard-4 + 1 × n1-standard-2,1,2,1,100 GB pd-balanced,2GB,33,0,65.1,complete,baseline: NodeManager stopped on comp644-x86-w-1,worker_scaling_1w_20261123T080830Z
+Run D,worker_scaling,1 × n2-standard-4 + 5 × n1-standard-2,5,5,7,80 GB pd-balanced,2GB,33,0,24.0,complete,5 workers (resized from 2),worker_scaling_5w_20261123T100107Z

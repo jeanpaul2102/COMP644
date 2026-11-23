@@ -1,0 +1,7 @@
+Experiment I — data grew 50× (100MB → 5GB) while total time grew only 22.3× (scaling exponent b = 0.79: sub-linear).
+Experiment I — the linear model T = 42 s + 272 s/GB fits almost exactly (R² = 1.000). The fixed overhead is 66% of the 100MB run but only 3% of the 5GB run, so time is close to linear once the data is large.
+Experiment I — aggregate throughput rose from 17.6 MB/s (100MB) to 39.3 MB/s (5GB) but only by 12% after 1GB: once the data fills every executor the cluster is saturated, and more data just takes proportionally longer.
+Experiment II — 1 → 2 workers (1 → 3 executors): 21.1 → 9.8 min, step speedup 2.15× for 2.0× the workers (step efficiency 108%).
+Experiment II — 2 → 5 workers (3 → 7 executors): 9.8 → 7.0 min, step speedup 1.40× for 2.5× the workers (step efficiency 56%).
+Experiment II — overall 5 workers vs 1: speedup 3.02× (efficiency 60%); share of shuffle data crossing the network rose to 74%.
+Cost — cost per application pass: 1 worker $0.146, 2 workers $0.091, 5 workers $0.112. The cheapest is 2 workers; the fastest (5 workers) costs 23% more per pass for 29% less time.
